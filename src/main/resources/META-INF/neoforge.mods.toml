@@ -1,0 +1,34 @@
+﻿modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+showAsResourcePack=false
+issueTrackerURL="https://github.com/d1ts05/CreateAnalyzer/issues"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="${mod_authors}"
+description='''${mod_description}'''
+displayURL="https://github.com/d1ts05/CreateAnalyzer"
+
+[[dependencies.createanalyzer]]
+    modId="neoforge"
+    type="required"
+    versionRange="${neo_version_range}"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.createanalyzer]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.createanalyzer]]
+    modId="create"
+    type="optional"
+    versionRange="[0.5.1,)"
+    ordering="AFTER"
+    side="CLIENT"

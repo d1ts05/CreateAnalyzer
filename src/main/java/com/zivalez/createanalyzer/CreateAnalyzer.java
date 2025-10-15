@@ -1,24 +1,24 @@
-package com.zivalez.createanalyzer;
+﻿package com.zivalez.createanalyzer;
 
-import net.neoforged.api.distmarker.Dist;
+import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
-import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.fml.common.EventBusSubscriber;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 @Mod(CreateAnalyzer.MOD_ID)
 public class CreateAnalyzer {
     public static final String MOD_ID = "createanalyzer";
+    public static final Logger LOGGER = LoggerFactory.getLogger(CreateAnalyzer.class);
 
-    public CreateAnalyzer() {
-        // init common if needed
+    public CreateAnalyzer(IEventBus modEventBus) {
+        LOGGER.info("Create Analyzer initializing...");
+        
+        // Register client setup
+        modEventBus.addListener(this::clientSetup);
     }
 
-    @EventBusSubscriber(bus = EventBusSubscriber.Bus.MOD, modid = MOD_ID, value = Dist.CLIENT)
-    public static class ClientModBus {
-        @SubscribeEvent
-        public static void onClientSetup(final FMLClientSetupEvent event) {
-            // Register HUD overlay, keybinds, etc.
-        }
+    private void clientSetup(final FMLClientSetupEvent event) {
+        LOGGER.info("Create Analyzer client setup complete!");
     }
 }
