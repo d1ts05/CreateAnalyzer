@@ -1,0 +1,50 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Java
+*.class
+*.log
+hs_err_pid*
+replay_pid*
+
+# Build / outputs
+/build/
+/out/
+/bin/
+/target/
+/dist/
+
+# Gradle
+.gradle/
+build/
+# Keep wrapper if present
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# Minecraft dev/NeoForge
+/run/
+/logs/
+/crash-reports/
+latest.log
+debug.log
+
+# Local env
+.env
+*.env
+*.local
+
+# Misc
+*.hprof
+*.nps
+*.jfr
