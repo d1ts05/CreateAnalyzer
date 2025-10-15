@@ -1,4 +1,4 @@
-﻿package com.zivalez.createanalyzer;
+package com.zivalez.createanalyzer;
 
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
